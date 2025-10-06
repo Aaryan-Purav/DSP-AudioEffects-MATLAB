@@ -1,0 +1,17 @@
+# MATLAB temporary and backup files
+*.asv
+*.autosave
+*.fig
+*.mex*
+*.slxc
+*.slx
+*.mdl
+*.log
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+
+# Generated results (we can re-create them)
+/results/*.wav
+/results/spectrograms/*.png
